@@ -1,6 +1,6 @@
 This is a work-in-progress.
 
-The process of re-enabling a canceled or declined match is much more complex than if the match was successful.  First you need to make sure the client is not involved in another match (add link).  Then make sure the opportunity has not been re-matched (add link).
+The process of re-enabling a canceled or declined match is much more complex than if the match was successful.  First you need to [make sure the client is not involved in another match](Make-Sure-Client-is-not-Involved-in-Another-Match).  Then make sure the opportunity has not been re-matched (add link).
 
 Finally, you can cleanup the match.
 
